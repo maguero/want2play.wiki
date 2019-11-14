@@ -10,4 +10,5 @@
 * Users
 * Player
 * Matches
+* Teams
 * Player Rates
